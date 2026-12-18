@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSI Bottom Scanner</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#18181b; --muted:#71717a; --line:#e4e4e7;
+          --green:#15803d; --amber:#b45309; --accent:#4f46e5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111113; --card:#1a1a1d; --ink:#f4f4f5; --muted:#a1a1aa; --line:#2e2e33;
+            --green:#4ade80; --amber:#fbbf24; --accent:#818cf8; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background:var(--bg); color:var(--ink); }
+  header { padding:24px 28px 8px; }
+  h1 { margin:0; font-size:22px; letter-spacing:-.01em; }
+  .sub { color:var(--muted); margin-top:4px; }
+  .stats { display:flex; gap:12px; flex-wrap:wrap; padding:12px 28px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; min-width:120px; }
+  .stat b { display:block; font-size:20px; }
+  .stat span { color:var(--muted); font-size:12px; }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; padding:8px 28px 14px; }
+  select, input { font:inherit; padding:7px 10px; border-radius:8px; border:1px solid var(--line);
+                  background:var(--card); color:var(--ink); }
+  .wrap { padding:0 28px 40px; overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line);
+          border-radius:10px; overflow:hidden; }
+  th, td { padding:9px 12px; border-bottom:1px solid var(--line); text-align:left; white-space:nowrap; }
+  th { font-size:12px; color:var(--muted); font-weight:600; cursor:pointer; user-select:none; }
+  tr:last-child td { border-bottom:none; }
+  .pill { display:inline-block; padding:2px 8px; border-radius:99px; font-size:12px; font-weight:600; }
+  .Confirmed { color:var(--green); background:color-mix(in srgb, var(--green) 14%, transparent); }
+  .Forming { color:var(--amber); background:color-mix(in srgb, var(--amber) 14%, transparent); }
+  .tag { color:var(--muted); font-size:12px; margin-right:6px; }
+  a { color:var(--accent); text-decoration:none; }
+  .num { font-variant-numeric:tabular-nums; }
+  .empty { padding:40px; text-align:center; color:var(--muted); }
+  dialog { border:none; border-radius:12px; padding:0; max-width:min(920px, 96vw); background:var(--card); }
+  dialog img { display:block; max-width:100%; }
+  dialog::backdrop { background:rgba(0,0,0,.55); }
+</style>
+</head>
+<body>
+<header>
+  <h1>RSI Bottom Scanner</h1>
+  <div class="sub" id="sub"></div>
+</header>
+<div class="stats" id="stats"></div>
+<div class="filters">
+  <input id="q" placeholder="Search symbol…">
+  <select id="tf"><option value="">All timeframes</option><option>daily</option><option>weekly</option><option>monthly</option></select>
+  <select id="st"><option value="">All statuses</option><option>Confirmed</option><option>Forming</option></select>
+  <select id="pt"><option value="">All patterns</option><option>Double Bottom</option><option>Triple Bottom</option></select>
+  <select id="ex"><option value="">Any extras</option><option value="div">Bullish divergence</option><option value="vol">Volume up</option><option value="mtf">Multi-timeframe</option></select>
+  <select id="days"><option value="1">Latest run</option><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="9999">All</option></select>
+</div>
+<div class="wrap"><table>
+  <thead><tr>
+    <th data-k="alert_date">Date</th><th data-k="symbol">Symbol</th><th data-k="timeframe">TF</th>
+    <th data-k="pattern">Pattern</th><th data-k="status">Status</th><th data-k="score">Score</th>
+    <th data-k="close">Price ₹</th><th>RSI lows</th><th data-k="neckline">Neck</th><th>Extras</th><th>Chart</th>
+  </tr></thead>
+  <tbody id="rows"></tbody>
+</table></div>
+<dialog id="dlg"><img id="img" alt="Signal chart"></dialog>
+<script>
+const DATA = [];
+const META = {};
+let sortKey = "alert_date", sortDir = -1;
+const $ = id => document.getElementById(id);
+$("sub").textContent = META.updated ? `Last scan: ${META.updated}` + (META.scanned ? ` · ${META.scanned} stocks scanned` : "") : "No scans yet";
+
+function filtered() {
+  const q = $("q").value.trim().toUpperCase(), tf = $("tf").value, st = $("st").value,
+        pt = $("pt").value, ex = $("ex").value, days = +$("days").value;
+  const latest = DATA.reduce((m, d) => d.alert_date > m ? d.alert_date : m, "");
+  const cut = new Date(latest || Date.now()); cut.setDate(cut.getDate() - (days - 1));
+  const cutS = cut.toISOString().slice(0, 10);
+  return DATA.filter(d => (!q || d.symbol.includes(q)) && (!tf || d.timeframe === tf) &&
+    (!st || d.status === st) && (!pt || d.pattern === pt) && d.alert_date >= cutS &&
+    (!ex || (ex === "div" && d.divergence) || (ex === "vol" && d.volume_ok) || (ex === "mtf" && d.mtf && d.mtf.length)))
+    .sort((a, b) => (a[sortKey] > b[sortKey] ? 1 : a[sortKey] < b[sortKey] ? -1 : 0) * sortDir || b.score - a.score);
+}
+function render() {
+  const rows = filtered();
+  const conf = rows.filter(r => r.status === "Confirmed").length;
+  $("stats").innerHTML = [
+    [rows.length, "signals shown"], [conf, "confirmed"], [rows.length - conf, "forming"],
+    [rows.filter(r => r.divergence).length, "with divergence"], [new Set(rows.map(r => r.symbol)).size, "stocks"]
+  ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join("");
+  if (!rows.length) { $("rows").innerHTML = `<tr><td colspan="11" class="empty">No signals match these filters.</td></tr>`; return; }
+  $("rows").innerHTML = rows.map(r => `<tr>
+    <td class="num">${r.alert_date}</td>
+    <td><a href="https://www.tradingview.com/chart/?symbol=NSE:${r.symbol}" target="_blank" rel="noopener"><b>${r.symbol}</b></a></td>
+    <td>${r.timeframe}</td><td>${r.pattern}</td>
+    <td><span class="pill ${r.status}">${r.status}</span></td>
+    <td class="num">${r.score}</td><td class="num">${(+r.close).toLocaleString("en-IN", {maximumFractionDigits: 2})}</td>
+    <td class="num">${r.bottoms.map(b => b.rsi.toFixed(1)).join(" / ")}</td>
+    <td class="num">${(+r.neckline).toFixed(1)}</td>
+    <td>${r.divergence ? '<span class="tag">divergence</span>' : ""}${r.volume_ok ? '<span class="tag">volume</span>' : ""}${r.mtf && r.mtf.length ? '<span class="tag">🔥 ' + r.mtf.join("+") + "</span>" : ""}</td>
+    <td>${r.chart ? `<a href="#" data-c="${r.chart}">view</a>` : ""}</td></tr>`).join("");
+}
+document.querySelectorAll("th[data-k]").forEach(th => th.onclick = () => {
+  const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : -1; sortKey = k; render(); });
+["q", "tf", "st", "pt", "ex", "days"].forEach(id => $(id).addEventListener("input", render));
+$("rows").addEventListener("click", e => { const c = e.target.dataset.c; if (c) { e.preventDefault(); $("img").src = c; $("dlg").showModal(); } });
+$("dlg").onclick = () => $("dlg").close();
+render();
+</script>
+</body>
+</html>

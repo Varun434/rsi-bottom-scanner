@@ -1,0 +1,8 @@
+# Your own list of stocks (used when universe.source = watchlist in config.yaml,
+# or by the back-test with --universe watchlist).
+# One NSE symbol per line. Lines starting with # are ignored.
+TATASTEEL
+SAIL
+NHPC
+IRFC
+BEL

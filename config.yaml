@@ -1,0 +1,107 @@
+# ============================================================
+#  RSI Bottom Scanner - settings
+#  Change any number here; no code changes needed.
+# ============================================================
+
+# ---------- Which stocks to scan ----------
+universe:
+  # all_nse          = every NSE-listed equity (~2,000+)
+  # nifty500         = Nifty 500 companies only
+  # niftytotalmarket = Nifty Total Market (~750)
+  # watchlist        = only the symbols in watchlist.txt
+  source: all_nse
+  # Optional sector filter (works with nifty500 / niftytotalmarket,
+  # which carry an "Industry" column). Empty list = all sectors.
+  # Example: ["Financial Services", "Information Technology"]
+  sectors: []
+
+# ---------- Price & penny-stock filters ----------
+filters:
+  max_price: 2000          # only stocks under Rs 2,000
+  min_price: 20            # below this = penny stock, skipped
+  min_avg_volume: 100000   # 20-day average shares traded per day (1 lakh)
+  min_avg_traded_value: 10000000   # 20-day avg (price x volume) in Rs = 1 crore
+  avg_window: 20
+
+# ---------- RSI ----------
+rsi:
+  period: 14               # standard RSI length
+
+# ---------- Pattern rules (per timeframe) ----------
+# bottom_zone     : at least one bottom must be at/below this RSI value
+# max_zone_excess : the other bottom(s) may be up to this many points above bottom_zone
+# lower_tolerance : later bottom may be at most this many points LOWER than the first
+# higher_tolerance: later bottom may be at most this many points HIGHER than the first
+# triple_band     : for triple bottoms, max RSI distance between the highest and lowest of the 3 lows
+# min_bounce      : RSI must rise at least this much between bottoms (neckline height)
+# min_gap/max_gap : candles between two bottoms
+# recent_bars     : signal must have happened in the last N candles ("latest")
+# pivot_left/right: candles on each side used to confirm a swing low
+patterns:
+  daily:
+    enabled: true
+    bottom_zone: 35
+    max_zone_excess: 8
+    lower_tolerance: 3
+    higher_tolerance: 8
+    triple_band: 6
+    min_bounce: 8
+    min_gap: 5
+    max_gap: 40
+    recent_bars: 3
+    pivot_left: 3
+    pivot_right: 2
+  weekly:
+    enabled: true
+    bottom_zone: 38
+    max_zone_excess: 8
+    lower_tolerance: 3
+    higher_tolerance: 8
+    triple_band: 6
+    min_bounce: 8
+    min_gap: 4
+    max_gap: 30
+    recent_bars: 2
+    pivot_left: 2
+    pivot_right: 1
+  monthly:
+    enabled: true
+    bottom_zone: 42
+    max_zone_excess: 8
+    lower_tolerance: 3
+    higher_tolerance: 8
+    triple_band: 6
+    min_bounce: 6
+    min_gap: 3
+    max_gap: 24
+    recent_bars: 1
+    pivot_left: 2
+    pivot_right: 1
+
+# ---------- Which alerts to send ----------
+alerts:
+  forming: true            # early warning (second bottom in, RSI turning up)
+  confirmed: true          # RSI crossed above the neckline
+  double_bottom: true
+  triple_bottom: true
+  min_score: 0             # only alert if score >= this (0 = everything)
+  dedupe_days: 30          # don't repeat the same signal within N days
+  max_charts: 15           # max chart images per run (Telegram flood control)
+
+# ---------- Extra signal checks (raise the score) ----------
+extras:
+  divergence: true         # price lower low + RSI higher low
+  volume_check: true       # volume rising at the latest bottom
+  volume_ratio: 1.2        # latest-bottom volume vs 20-bar average
+  multi_timeframe: true    # bonus when 2+ timeframes signal together
+
+# ---------- Data download ----------
+data:
+  history_period: 10y      # enough for monthly RSI
+  batch_size: 80           # tickers per download request
+  pause_seconds: 1.0       # pause between batches (be polite to Yahoo)
+
+# ---------- Dashboard ----------
+dashboard:
+  enabled: true
+  keep_days: 180           # how much signal history to show
