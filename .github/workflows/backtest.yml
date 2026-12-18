@@ -1,0 +1,48 @@
+name: Back-test
+
+on:
+  workflow_dispatch:
+    inputs:
+      universe:
+        description: "Stocks to test: nifty500, niftytotalmarket, all_nse or watchlist"
+        default: nifty500
+      limit:
+        description: "Test only the first N stocks (0 = all)"
+        default: "200"
+      symbols:
+        description: "Or a comma-separated list, e.g. TATASTEEL,SAIL (overrides the above)"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run back-test
+        env:
+          SYMBOLS: ${{ inputs.symbols }}
+          UNIVERSE: ${{ inputs.universe }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          if [ -n "$SYMBOLS" ]; then
+            python backtest.py --symbols "$SYMBOLS"
+          else
+            python backtest.py --universe "$UNIVERSE" --limit "$LIMIT"
+          fi
+      - name: Save report
+        run: |
+          git config user.name "rsi-scanner-bot"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p reports
+          git add reports
+          git diff --cached --quiet || git commit -m "Back-test $(date -u +%F)"
+          git push
