@@ -96,14 +96,17 @@ def run(cfg: dict, data: dict[str, pd.DataFrame], meta: pd.DataFrame, dry_run: b
         records.append(d)
 
     if not dry_run:
-        for msg in notify.build_messages(new, run_date):
-            notify.send_text(msg)
+        sent_ok = all([notify.send_text(msg) for msg in notify.build_messages(new, run_date)])
         for s, d in zip(new, records):
             if d.get("_chart_path"):
                 notify.send_photo(Path(d["_chart_path"]), notify.format_signal(s))
-        for s in new:
-            state.mark(st, s.key)
-        state.save(st)
+        if sent_ok:
+            for s in new:
+                state.mark(st, s.key)
+            state.save(st)
+        else:
+            log.error("Telegram summary could not be delivered - these signals "
+                      "will be sent again on the next run")
     else:
         for msg in notify.build_messages(new, run_date):
             print(msg)

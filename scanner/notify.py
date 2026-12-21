@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import logging
 import os
+import time
 from pathlib import Path
 
 import requests
@@ -56,17 +57,42 @@ def build_messages(signals: list, run_date: str, limit: int = 3800) -> list[str]
     return msgs
 
 
+def _post(method: str, data: dict, files: dict | None = None, tries: int = 5) -> bool:
+    """Call the Telegram API, retrying on network glitches and rate limits.
+    Never raises - a Telegram problem must not crash the scan."""
+    token, _ = _creds()
+    url = f"https://api.telegram.org/bot{token}/{method}"
+    for attempt in range(1, tries + 1):
+        try:
+            if files:
+                for f in files.values():
+                    f.seek(0)
+            r = requests.post(url, data=data, files=files, timeout=60)
+            if r.ok:
+                return True
+            if r.status_code == 429:                       # too many messages
+                wait = r.json().get("parameters", {}).get("retry_after", 5)
+                log.warning("Telegram rate limit, waiting %ss", wait)
+                time.sleep(wait + 1)
+                continue
+            log.error("Telegram error %s: %s", r.status_code, r.text[:300])
+            if r.status_code < 500:                        # bad token/chat id: retrying won't help
+                return False
+        except requests.RequestException as e:
+            log.warning("Telegram connection problem (try %d/%d): %s", attempt, tries, e)
+        time.sleep(min(30, 2 ** attempt))
+    return False
+
+
 def send_text(text: str) -> bool:
     token, chat = _creds()
     if not token or not chat:
         log.info("Telegram not configured - message:\n%s", text)
         return False
-    r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=30,
-                      data={"chat_id": chat, "text": text, "parse_mode": "HTML",
-                            "disable_web_page_preview": True})
-    if not r.ok:
-        log.error("Telegram error %s: %s", r.status_code, r.text[:300])
-    return r.ok
+    ok = _post("sendMessage", {"chat_id": chat, "text": text, "parse_mode": "HTML",
+                               "disable_web_page_preview": True})
+    time.sleep(1)
+    return ok
 
 
 def send_photo(path: Path, caption: str) -> bool:
@@ -74,9 +100,7 @@ def send_photo(path: Path, caption: str) -> bool:
     if not token or not chat:
         return False
     with open(path, "rb") as f:
-        r = requests.post(f"https://api.telegram.org/bot{token}/sendPhoto", timeout=60,
-                          data={"chat_id": chat, "caption": caption[:1000], "parse_mode": "HTML"},
-                          files={"photo": f})
-    if not r.ok:
-        log.error("Telegram photo error %s: %s", r.status_code, r.text[:300])
-    return r.ok
+        ok = _post("sendPhoto", {"chat_id": chat, "caption": caption[:1000], "parse_mode": "HTML"},
+                   files={"photo": f})
+    time.sleep(1)
+    return ok
