@@ -2,7 +2,7 @@ name: Daily RSI scan
 
 on:
   schedule:
-# 10:45 UTC = 4:15 PM IST, Monday-Friday (after NSE close) - daily
+    # 10:45 UTC = 4:15 PM IST, Monday-Friday (after NSE close) - daily
     - cron: "45 10 * * 1-5"
   workflow_dispatch:
     inputs:
@@ -23,9 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -52,4 +52,7 @@ jobs:
           mkdir -p data
           git add data docs
           git diff --cached --quiet || git commit -m "Scan $(date -u +%F)"
-          git push
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && break
+            sleep 5
+          done
