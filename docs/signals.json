@@ -2,6 +2,1557 @@
  {
   "timeframe": "weekly",
   "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 522,
+  "event_date": "2026-12-25",
+  "bottoms": [
+   {
+    "date": "2026-03-27",
+    "rsi": 37.59,
+    "low": 381.1
+   },
+   {
+    "date": "2026-10-23",
+    "rsi": 35.5,
+    "low": 352.8
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 39.71,
+    "low": 360.65
+   }
+  ],
+  "neckline": 55.57,
+  "rsi_now": 39.96,
+  "close": 370.55,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 2.7,
+  "score": 96,
+  "symbol": "DBL",
+  "name": "Dilip Buildcon Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "DBL|weekly|Triple Bottom|Forming|2026-12-18",
+  "chart": "charts/2026-12-21_DBL_weekly_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-08",
+    "rsi": 29.11,
+    "low": 239.05
+   },
+   {
+    "date": "2026-10-23",
+    "rsi": 29.91,
+    "low": 220.96
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 33.94,
+    "low": 215.31
+   }
+  ],
+  "neckline": 53.08,
+  "rsi_now": 44.87,
+  "close": 223.77,
+  "divergence": true,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": 3.9,
+  "score": 92,
+  "symbol": "NLCINDIA",
+  "name": "NLC India Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "NLCINDIA|daily|Triple Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_NLCINDIA_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 522,
+  "event_date": "2026-12-25",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 28.48,
+    "low": 345.51
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 32.08,
+    "low": 336.1
+   }
+  ],
+  "neckline": 42.1,
+  "rsi_now": 33.03,
+  "close": 340.95,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 1.4,
+  "score": 89,
+  "symbol": "CHAMBLFERT",
+  "name": "Chambal Fertilizers & Chemicals Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "CHAMBLFERT|weekly|Double Bottom|Forming|2026-12-18",
+  "chart": "charts/2026-12-21_CHAMBLFERT_weekly_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-09-16",
+    "rsi": 33.68,
+    "low": 147.15
+   },
+   {
+    "date": "2026-10-23",
+    "rsi": 28.03,
+    "low": 132.25
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 33.94,
+    "low": 130.82
+   }
+  ],
+  "neckline": 57.74,
+  "rsi_now": 36.39,
+  "close": 132.0,
+  "divergence": true,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": 0.9,
+  "score": 88,
+  "symbol": "GSFC",
+  "name": "Gujarat State Fertilizers & Chemicals Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "GSFC|daily|Triple Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_GSFC_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2469,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 31.44,
+    "low": 626.9
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 37.3,
+    "low": 610.8
+   }
+  ],
+  "neckline": 59.94,
+  "rsi_now": 39.47,
+  "close": 614.55,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.6,
+  "score": 86,
+  "symbol": "CENTURYPLY",
+  "name": "Century Plyboards (India) Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "CENTURYPLY|daily|Double Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_CENTURYPLY_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 24.16,
+    "low": 38.3
+   },
+   {
+    "date": "2026-11-18",
+    "rsi": 28.77,
+    "low": 36.5
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 26.65,
+    "low": 33.35
+   }
+  ],
+  "neckline": 49.55,
+  "rsi_now": 33.52,
+  "close": 34.32,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 2.9,
+  "score": 85,
+  "symbol": "ABFRL",
+  "name": "Aditya Birla Fashion and Retail Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "ABFRL|daily|Triple Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_ABFRL_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 24.92,
+    "low": 54.2
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 27.57,
+    "low": 50.55
+   }
+  ],
+  "neckline": 48.47,
+  "rsi_now": 33.02,
+  "close": 51.15,
+  "divergence": true,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": 1.2,
+  "score": 85,
+  "symbol": "IFCI",
+  "name": "IFCI Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "IFCI|daily|Double Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_IFCI_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2113,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-11-03",
+    "rsi": 29.28,
+    "low": 483.2
+   },
+   {
+    "date": "2026-11-23",
+    "rsi": 33.73,
+    "low": 452.45
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 34.22,
+    "low": 417.0
+   }
+  ],
+  "neckline": 49.83,
+  "rsi_now": 41.94,
+  "close": 455.85,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 9.3,
+  "score": 82,
+  "symbol": "E2E",
+  "name": "E2E Networks Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "E2E|daily|Triple Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_E2E_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 20.92,
+    "low": 465.35
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 21.62,
+    "low": 425.0
+   }
+  ],
+  "neckline": 43.01,
+  "rsi_now": 21.93,
+  "close": 427.25,
+  "divergence": true,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": 0.5,
+  "score": 82,
+  "symbol": "JBMA",
+  "name": "JBM Auto Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "JBMA|daily|Double Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_JBMA_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 32.7,
+    "low": 66.76
+   },
+   {
+    "date": "2026-11-25",
+    "rsi": 35.2,
+    "low": 66.28
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 35.29,
+    "low": 65.5
+   }
+  ],
+  "neckline": 51.96,
+  "rsi_now": 38.46,
+  "close": 65.8,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.5,
+  "score": 81,
+  "symbol": "NMDC",
+  "name": "NMDC Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "NMDC|daily|Triple Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_NMDC_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 1417,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-23",
+    "rsi": 33.76,
+    "low": 147.41
+   },
+   {
+    "date": "2026-11-23",
+    "rsi": 37.95,
+    "low": 148.35
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 38.85,
+    "low": 143.6
+   }
+  ],
+  "neckline": 52.4,
+  "rsi_now": 40.67,
+  "close": 146.2,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 1.8,
+  "score": 80,
+  "symbol": "LXCHEM",
+  "name": "Laxmi Organic Industries Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "LXCHEM|daily|Triple Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_LXCHEM_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-12-08",
+    "rsi": 32.42,
+    "low": 343.75
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 30.66,
+    "low": 336.1
+   }
+  ],
+  "neckline": 42.86,
+  "rsi_now": 34.92,
+  "close": 340.95,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": 1.4,
+  "score": 77,
+  "symbol": "CHAMBLFERT",
+  "name": "Chambal Fertilizers & Chemicals Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "CHAMBLFERT|daily|Double Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_CHAMBLFERT_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-23",
+    "rsi": 29.94,
+    "low": 223.35
+   },
+   {
+    "date": "2026-11-25",
+    "rsi": 35.5,
+    "low": 230.8
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 34.23,
+    "low": 224.99
+   }
+  ],
+  "neckline": 63.36,
+  "rsi_now": 35.85,
+  "close": 225.25,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": 0.1,
+  "score": 77,
+  "symbol": "VEDL",
+  "name": "Vedanta Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "VEDL|daily|Triple Bottom|Forming|2026-12-17",
+  "chart": "charts/2026-12-21_VEDL_daily_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 418,
+  "event_date": "2026-12-25",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 25.27,
+    "low": 1319.0
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 32.15,
+    "low": 1301.0
+   }
+  ],
+  "neckline": 43.44,
+  "rsi_now": 32.83,
+  "close": 1312.8,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.9,
+  "score": 76,
+  "symbol": "DALBHARAT",
+  "name": "Dalmia Bharat Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "DALBHARAT|weekly|Double Bottom|Forming|2026-12-18",
+  "chart": "charts/2026-12-21_DALBHARAT_weekly_Forming.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 2468,
+  "event_date": "2026-12-18",
+  "bottoms": [
+   {
+    "date": "2026-10-23",
+    "rsi": 33.77,
+    "low": 1251.9
+   },
+   {
+    "date": "2026-12-16",
+    "rsi": 32.68,
+    "low": 1269.1
+   }
+  ],
+  "neckline": 52.92,
+  "rsi_now": 46.96,
+  "close": 1310.1,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": 3.2,
+  "score": 76,
+  "symbol": "KPIL",
+  "name": "Kalpataru Projects International Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "KPIL|daily|Double Bottom|Confirmed|2026-12-16",
+  "chart": "charts/2026-12-21_KPIL_daily_Confirmed.png",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 261,
+  "event_date": "2026-12-25",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 35.96,
+    "low": 790.05
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 36.73,
+    "low": 711.45
+   }
+  ],
+  "neckline": 44.88,
+  "rsi_now": 38.13,
+  "close": 778.85,
+  "divergence": true,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": 9.5,
+  "score": 76,
+  "symbol": "MAPMYINDIA",
+  "name": "C.E. Info Systems Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "MAPMYINDIA|weekly|Double Bottom|Forming|2026-12-18",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 554,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-26",
+    "rsi": 23.4,
+    "low": 240.1
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 25.37,
+    "low": 232.8
+   }
+  ],
+  "neckline": 57.61,
+  "rsi_now": 27.49,
+  "close": 234.1,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.6,
+  "score": 75,
+  "symbol": "NORTHARC",
+  "name": "Northern Arc Capital Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "NORTHARC|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 537,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-09-16",
+    "rsi": 30.25,
+    "low": 65.91
+   },
+   {
+    "date": "2026-10-26",
+    "rsi": 25.47,
+    "low": 59.91
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 27.81,
+    "low": 54.28
+   }
+  ],
+  "neckline": 66.99,
+  "rsi_now": 31.28,
+  "close": 54.09,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": -0.4,
+  "score": 74,
+  "symbol": "LLOYDSENT",
+  "name": "Lloyds Enterprises Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "LLOYDSENT|daily|Triple Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 522,
+  "event_date": "2026-12-25",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 29.52,
+    "low": 145.34
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 30.72,
+    "low": 130.2
+   }
+  ],
+  "neckline": 41.19,
+  "rsi_now": 30.77,
+  "close": 131.0,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.6,
+  "score": 74,
+  "symbol": "V2RETAIL",
+  "name": "V2 Retail Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "V2RETAIL|weekly|Double Bottom|Forming|2026-12-18",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2463,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-09-09",
+    "rsi": 33.75,
+    "low": 624.42
+   },
+   {
+    "date": "2026-10-30",
+    "rsi": 30.53,
+    "low": 588.0
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 33.64,
+    "low": 614.7
+   }
+  ],
+  "neckline": 63.38,
+  "rsi_now": 46.23,
+  "close": 639.55,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": 4.0,
+  "score": 72,
+  "symbol": "ITDC",
+  "name": "India Tourism Development Corporation Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "ITDC|daily|Triple Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 276,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-08",
+    "rsi": 31.15,
+    "low": 1950.0
+   },
+   {
+    "date": "2026-10-28",
+    "rsi": 31.1,
+    "low": 1795.1
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 30.45,
+    "low": 1699.9
+   }
+  ],
+  "neckline": 62.78,
+  "rsi_now": 43.82,
+  "close": 1813.4,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": 6.7,
+  "score": 72,
+  "symbol": "PIRAMALFIN",
+  "name": "Piramal Finance Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "PIRAMALFIN|daily|Triple Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-11-18",
+    "rsi": 30.99,
+    "low": 956.7
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 36.52,
+    "low": 938.3
+   }
+  ],
+  "neckline": 47.87,
+  "rsi_now": 38.67,
+  "close": 942.9,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.5,
+  "score": 72,
+  "symbol": "STAR",
+  "name": "Strides Pharma Science Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "STAR|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 518,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-26",
+    "rsi": 32.03,
+    "low": 70.26
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 39.34,
+    "low": 70.51
+   }
+  ],
+  "neckline": 59.9,
+  "rsi_now": 44.63,
+  "close": 72.18,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 2.4,
+  "score": 71,
+  "symbol": "NIVABUPA",
+  "name": "Niva Bupa Health Insurance Company Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "NIVABUPA|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 110,
+  "event_date": "2026-12-25",
+  "bottoms": [
+   {
+    "date": "2026-10-23",
+    "rsi": 35.57,
+    "low": 70.5
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 39.52,
+    "low": 70.51
+   }
+  ],
+  "neckline": 49.79,
+  "rsi_now": 40.71,
+  "close": 72.18,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 2.4,
+  "score": 71,
+  "symbol": "NIVABUPA",
+  "name": "Niva Bupa Health Insurance Company Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "NIVABUPA|weekly|Double Bottom|Forming|2026-12-18",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 1227,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-11-20",
+    "rsi": 33.15,
+    "low": 201.24
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 38.2,
+    "low": 199.0
+   }
+  ],
+  "neckline": 63.81,
+  "rsi_now": 40.21,
+  "close": 201.23,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 1.1,
+  "score": 70,
+  "symbol": "CMSINFO",
+  "name": "CMS Info Systems Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "CMSINFO|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-11-09",
+    "rsi": 33.31,
+    "low": 508.55
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 37.09,
+    "low": 504.15
+   }
+  ],
+  "neckline": 59.89,
+  "rsi_now": 37.23,
+  "close": 503.65,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": -0.1,
+  "score": 70,
+  "symbol": "INTELLECT",
+  "name": "Intellect Design Arena Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "INTELLECT|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 300,
+  "event_date": "2026-12-25",
+  "bottoms": [
+   {
+    "date": "2026-10-23",
+    "rsi": 37.92,
+    "low": 130.2
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 40.16,
+    "low": 131.5
+   }
+  ],
+  "neckline": 52.81,
+  "rsi_now": 41.02,
+  "close": 134.01,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 1.9,
+  "score": 70,
+  "symbol": "SURYODAY",
+  "name": "Suryoday Small Finance Bank Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "SURYODAY|weekly|Double Bottom|Forming|2026-12-18",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 26.82,
+    "low": 93.11
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 34.16,
+    "low": 96.4
+   }
+  ],
+  "neckline": 62.75,
+  "rsi_now": 46.97,
+  "close": 100.4,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": 4.1,
+  "score": 69,
+  "symbol": "RCF",
+  "name": "Rashtriya Chemicals and Fertilizers Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "RCF|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 522,
+  "event_date": "2026-12-25",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 32.34,
+    "low": 298.35
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 31.2,
+    "low": 276.7
+   }
+  ],
+  "neckline": 40.45,
+  "rsi_now": 31.79,
+  "close": 289.95,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 4.8,
+  "score": 68,
+  "symbol": "MAHLIFE",
+  "name": "Mahindra Lifespace Developers Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "MAHLIFE|weekly|Double Bottom|Forming|2026-12-18",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 522,
+  "event_date": "2026-12-25",
+  "bottoms": [
+   {
+    "date": "2026-10-23",
+    "rsi": 33.57,
+    "low": 67.51
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 37.51,
+    "low": 69.0
+   }
+  ],
+  "neckline": 47.85,
+  "rsi_now": 37.63,
+  "close": 69.86,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": 1.2,
+  "score": 67,
+  "symbol": "NITCO",
+  "name": "Nitco Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "NITCO|weekly|Double Bottom|Forming|2026-12-18",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 659,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-27",
+    "rsi": 32.87,
+    "low": 480.15
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 34.25,
+    "low": 502.15
+   }
+  ],
+  "neckline": 66.18,
+  "rsi_now": 36.92,
+  "close": 513.35,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": 2.2,
+  "score": 66,
+  "symbol": "AIIL",
+  "name": "Authum Investment & Infrastructure Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "AIIL|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-23",
+    "rsi": 26.55,
+    "low": 491.35
+   },
+   {
+    "date": "2026-11-06",
+    "rsi": 26.85,
+    "low": 446.0
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 25.77,
+    "low": 424.8
+   }
+  ],
+  "neckline": 37.02,
+  "rsi_now": 28.76,
+  "close": 427.3,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 0.6,
+  "score": 64,
+  "symbol": "GNFC",
+  "name": "Gujarat Narmada Valley Fertilizers and Chemicals Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "GNFC|daily|Triple Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-26",
+    "rsi": 30.9,
+    "low": 138.99
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 28.79,
+    "low": 126.7
+   }
+  ],
+  "neckline": 47.43,
+  "rsi_now": 47.27,
+  "close": 137.05,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": 8.2,
+  "score": 63,
+  "symbol": "GAEL",
+  "name": "Gujarat Ambuja Exports Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "GAEL|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-12-07",
+    "rsi": 32.54,
+    "low": 366.0
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 30.46,
+    "low": 341.0
+   }
+  ],
+  "neckline": 43.99,
+  "rsi_now": 34.16,
+  "close": 346.2,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": 1.5,
+  "score": 62,
+  "symbol": "BAJAJCON",
+  "name": "Bajaj Consumer Care Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "BAJAJCON|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 35,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-11-25",
+    "rsi": 28.57,
+    "low": 228.05
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 35.42,
+    "low": 236.55
+   }
+  ],
+  "neckline": 53.91,
+  "rsi_now": 36.15,
+  "close": 237.55,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.4,
+  "score": 58,
+  "symbol": "BONDADA",
+  "name": "Bondada Engineering Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "BONDADA|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2267,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 29.94,
+    "low": 550.35
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 31.3,
+    "low": 552.05
+   }
+  ],
+  "neckline": 53.51,
+  "rsi_now": 43.56,
+  "close": 570.1,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 3.3,
+  "score": 57,
+  "symbol": "GODREJAGRO",
+  "name": "Godrej Agrovet Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "GODREJAGRO|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 50,
+  "event_date": "2026-12-17",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 32.92,
+    "low": 97.55
+   },
+   {
+    "date": "2026-12-15",
+    "rsi": 39.28,
+    "low": 103.8
+   }
+  ],
+  "neckline": 51.66,
+  "rsi_now": 39.54,
+  "close": 103.82,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.0,
+  "score": 56,
+  "symbol": "GERMAN",
+  "name": "German Green Steel and Power Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "GERMAN|daily|Double Bottom|Forming|2026-12-15",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-11-20",
+    "rsi": 34.93,
+    "low": 75.25
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 40.34,
+    "low": 76.55
+   }
+  ],
+  "neckline": 61.35,
+  "rsi_now": 41.22,
+  "close": 77.4,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 1.1,
+  "score": 55,
+  "symbol": "ANDHRSUGAR",
+  "name": "The Andhra Sugars Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "ANDHRSUGAR|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 591,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-28",
+    "rsi": 34.38,
+    "low": 134.0
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 39.39,
+    "low": 142.73
+   }
+  ],
+  "neckline": 70.34,
+  "rsi_now": 49.42,
+  "close": 150.62,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 5.5,
+  "score": 55,
+  "symbol": "AVANTEL",
+  "name": "Avantel Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "AVANTEL|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 52,
+  "event_date": "2026-12-17",
+  "bottoms": [
+   {
+    "date": "2026-11-03",
+    "rsi": 34.95,
+    "low": 272.5
+   },
+   {
+    "date": "2026-12-15",
+    "rsi": 42.41,
+    "low": 293.0
+   }
+  ],
+  "neckline": 58.55,
+  "rsi_now": 44.82,
+  "close": 299.5,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 2.2,
+  "score": 55,
+  "symbol": "ELEVATE",
+  "name": "Elevate Campuses Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "ELEVATE|daily|Double Bottom|Forming|2026-12-15",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 50,
+  "event_date": "2026-12-17",
+  "bottoms": [
+   {
+    "date": "2026-11-03",
+    "rsi": 34.12,
+    "low": 326.6
+   },
+   {
+    "date": "2026-12-15",
+    "rsi": 35.31,
+    "low": 336.0
+   }
+  ],
+  "neckline": 60.52,
+  "rsi_now": 44.36,
+  "close": 350.0,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 4.2,
+  "score": 55,
+  "symbol": "ORIENTCABL",
+  "name": "Orient Cables (India) Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "ORIENTCABL|daily|Double Bottom|Forming|2026-12-15",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 33.0,
+    "low": 343.35
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 33.2,
+    "low": 374.55
+   }
+  ],
+  "neckline": 68.74,
+  "rsi_now": 33.34,
+  "close": 375.0,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 0.1,
+  "score": 51,
+  "symbol": "KRBL",
+  "name": "KRBL Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "KRBL|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-11-23",
+    "rsi": 33.25,
+    "low": 133.4
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 32.13,
+    "low": 125.7
+   }
+  ],
+  "neckline": 45.17,
+  "rsi_now": 36.12,
+  "close": 127.31,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 1.3,
+  "score": 51,
+  "symbol": "NOCIL",
+  "name": "NOCIL Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "NOCIL|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2470,
+  "event_date": "2026-12-21",
+  "bottoms": [
+   {
+    "date": "2026-11-18",
+    "rsi": 36.48,
+    "low": 541.15
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 33.72,
+    "low": 525.0
+   }
+  ],
+  "neckline": 51.88,
+  "rsi_now": 45.44,
+  "close": 550.3,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 4.8,
+  "score": 50,
+  "symbol": "PREMEXPLN",
+  "name": "Premier Explosives Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "PREMEXPLN|daily|Double Bottom|Forming|2026-12-17",
+  "alert_date": "2026-12-21"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Triple Bottom",
   "status": "Confirmed",
   "event_index": 520,
   "event_date": "2026-12-11",
