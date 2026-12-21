@@ -2,7 +2,7 @@ name: Daily RSI scan
 
 on:
   schedule:
-    # 10:45 UTC = 4:15 PM IST, Monday-Friday (after NSE close)
+# 10:45 UTC = 4:15 PM IST, Monday-Friday (after NSE close) - daily
     - cron: "45 10 * * 1-5"
   workflow_dispatch:
     inputs:
