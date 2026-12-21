@@ -24,6 +24,7 @@ def format_signal(s) -> str:
         f"{fire}{icon} <b>{s.symbol}</b> ₹{s.close:,.2f} · {s.timeframe.title()}",
         f"RSI {s.pattern} — {s.status} (score {s.score})",
         f"Lows {lows} · neckline {s.neckline:.1f} · RSI now {s.rsi_now:.1f}",
+        f"Price {s.rise_pct:+.1f}% from bottom low",
     ]
     tags = []
     if s.divergence:

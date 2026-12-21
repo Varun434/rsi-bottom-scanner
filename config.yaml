@@ -35,11 +35,15 @@ rsi:
 # triple_band     : for triple bottoms, max RSI distance between the highest and lowest of the 3 lows
 # min_bounce      : RSI must rise at least this much between bottoms (neckline height)
 # min_gap/max_gap : candles between two bottoms
+# max_confirm_bars: neckline break only counts if it happens within N candles of the last bottom
+# max_rise_pct    : skip the signal if price is already more than this % above the last bottom's low
 # recent_bars     : signal must have happened in the last N candles ("latest")
 # pivot_left/right: candles on each side used to confirm a swing low
 patterns:
   daily:
     enabled: true
+    max_confirm_bars: 10
+    max_rise_pct: 10
     bottom_zone: 35
     max_zone_excess: 8
     lower_tolerance: 3
@@ -53,6 +57,8 @@ patterns:
     pivot_right: 2
   weekly:
     enabled: true
+    max_confirm_bars: 6
+    max_rise_pct: 12
     bottom_zone: 38
     max_zone_excess: 8
     lower_tolerance: 3
@@ -66,6 +72,8 @@ patterns:
     pivot_right: 1
   monthly:
     enabled: true
+    max_confirm_bars: 3
+    max_rise_pct: 20
     bottom_zone: 42
     max_zone_excess: 8
     lower_tolerance: 3

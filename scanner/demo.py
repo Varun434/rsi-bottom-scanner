@@ -31,7 +31,7 @@ def make_df(close: np.ndarray, seed: int, end: str | None = None, base_vol: floa
 
 # Scripted endings: fall, bounce, fall again (gentler), turn up
 FORMING = [(10, -0.10), (6, 0.07), (10, -0.10), (2, 0.025)]
-CONFIRMED = [(10, -0.10), (6, 0.07), (10, -0.10), (7, 0.10)]
+CONFIRMED = [(10, -0.10), (6, 0.07), (10, -0.10), (6, 0.08)]
 TRIPLE = [(10, -0.10), (6, 0.07), (9, -0.09), (6, 0.07), (9, -0.09), (2, 0.025)]
 
 

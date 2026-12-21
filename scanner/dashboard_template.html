@@ -60,7 +60,7 @@
   <thead><tr>
     <th data-k="alert_date">Date</th><th data-k="symbol">Symbol</th><th data-k="timeframe">TF</th>
     <th data-k="pattern">Pattern</th><th data-k="status">Status</th><th data-k="score">Score</th>
-    <th data-k="close">Price ₹</th><th>RSI lows</th><th data-k="neckline">Neck</th><th>Extras</th><th>Chart</th>
+    <th data-k="close">Price ₹</th><th data-k="rise_pct">From low</th><th>RSI lows</th><th data-k="neckline">Neck</th><th>Extras</th><th>Chart</th>
   </tr></thead>
   <tbody id="rows"></tbody>
 </table></div>
@@ -90,13 +90,14 @@ function render() {
     [rows.length, "signals shown"], [conf, "confirmed"], [rows.length - conf, "forming"],
     [rows.filter(r => r.divergence).length, "with divergence"], [new Set(rows.map(r => r.symbol)).size, "stocks"]
   ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join("");
-  if (!rows.length) { $("rows").innerHTML = `<tr><td colspan="11" class="empty">No signals match these filters.</td></tr>`; return; }
+  if (!rows.length) { $("rows").innerHTML = `<tr><td colspan="12" class="empty">No signals match these filters.</td></tr>`; return; }
   $("rows").innerHTML = rows.map(r => `<tr>
     <td class="num">${r.alert_date}</td>
     <td><a href="https://www.tradingview.com/chart/?symbol=NSE:${r.symbol}" target="_blank" rel="noopener"><b>${r.symbol}</b></a></td>
     <td>${r.timeframe}</td><td>${r.pattern}</td>
     <td><span class="pill ${r.status}">${r.status}</span></td>
     <td class="num">${r.score}</td><td class="num">${(+r.close).toLocaleString("en-IN", {maximumFractionDigits: 2})}</td>
+    <td class="num">${r.rise_pct != null ? (r.rise_pct >= 0 ? "+" : "") + (+r.rise_pct).toFixed(1) + "%" : ""}</td>
     <td class="num">${r.bottoms.map(b => b.rsi.toFixed(1)).join(" / ")}</td>
     <td class="num">${(+r.neckline).toFixed(1)}</td>
     <td>${r.divergence ? '<span class="tag">divergence</span>' : ""}${r.volume_ok ? '<span class="tag">volume</span>' : ""}${r.mtf && r.mtf.length ? '<span class="tag">🔥 ' + r.mtf.join("+") + "</span>" : ""}</td>

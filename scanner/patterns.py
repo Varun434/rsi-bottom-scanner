@@ -39,6 +39,7 @@ class Signal:
     divergence: bool = False
     volume_ok: bool = False
     higher_low: bool = False
+    rise_pct: float = 0.0          # % price is above the last bottom's low
     score: int = 0
     symbol: str = ""
     name: str = ""
@@ -158,7 +159,7 @@ def find_patterns(df: pd.DataFrame, rsi_series: pd.Series, timeframe: str, p: di
     if latest_only:
         # the last bottom must be recent enough to produce an event in the
         # last `recent` candles; earlier bottoms can sit 2*max_gap before it
-        b2_min = n - recent - p["max_gap"] - R
+        b2_min = n - recent - p.get("max_confirm_bars", p["max_gap"]) - R
         piv = [i for i in piv if i >= b2_min - 2 * p["max_gap"]]
 
     dates = df.index
@@ -198,7 +199,7 @@ def find_patterns(df: pd.DataFrame, rsi_series: pd.Series, timeframe: str, p: di
         # walk forward: find neckline break, or failure (new low below the floor)
         confirm_at = None
         failed_at = None
-        for c in range(b2 + 1, min(n, b2 + p["max_gap"] + 1)):
+        for c in range(b2 + 1, min(n, b2 + p.get("max_confirm_bars", p["max_gap"]) + 1)):
             if r[c] < floor:
                 failed_at = c
                 break
@@ -210,13 +211,17 @@ def find_patterns(df: pd.DataFrame, rsi_series: pd.Series, timeframe: str, p: di
         bottoms = [{"date": dates[i].strftime("%Y-%m-%d"), "rsi": round(float(r[i]), 2),
                     "low": round(float(lows[i]), 2)} for i in idx]
 
-        def make(status: str, at: int) -> Signal:
+        def make(status: str, at: int) -> Signal | None:
             ref = n - 1 if latest_only else at      # live: today's values
+            rise = 100 * (closes[ref] / lows[idx[-1]] - 1)
+            if rise > p.get("max_rise_pct", 1e9):    # price already moved too far
+                return None
             s = Signal(timeframe=timeframe, pattern=pattern, status=status, event_index=at,
                        event_date=dates[at].strftime("%Y-%m-%d"), bottoms=bottoms,
                        neckline=round(neck, 2), rsi_now=round(float(r[ref]), 2),
                        close=round(float(closes[ref]), 2), divergence=div, volume_ok=vol_ok,
-                       higher_low=bool(r[idx[-1]] > r[idx[0]] + 1))
+                       higher_low=bool(r[idx[-1]] > r[idx[0]] + 1),
+                       rise_pct=round(float(rise), 1))
             s.score = _score(s, p)
             return s
 
@@ -224,15 +229,15 @@ def find_patterns(df: pd.DataFrame, rsi_series: pd.Series, timeframe: str, p: di
         if latest_only:
             last = n - 1
             if confirm_at is not None and confirm_at >= last - recent + 1:
-                signals.append(make("Confirmed", confirm_at))
+                _add(signals, make("Confirmed", confirm_at))
             elif (confirm_at is None and failed_at is None and known >= last - recent + 1
                   and r[last] > r[b2]):
-                signals.append(make("Forming", known))
+                _add(signals, make("Forming", known))
         else:
             if forming_valid and (confirm_at is None or confirm_at > known):
-                signals.append(make("Forming", known))
+                _add(signals, make("Forming", known))
             if confirm_at is not None:
-                signals.append(make("Confirmed", confirm_at))
+                _add(signals, make("Confirmed", confirm_at))
 
     # one signal per (pattern-status) for live use: keep the most recent / best
     if latest_only and signals:
@@ -242,6 +247,11 @@ def find_patterns(df: pd.DataFrame, rsi_series: pd.Series, timeframe: str, p: di
             best.setdefault(s.status, s)
         signals = list(best.values())
     return signals
+
+
+def _add(lst: list, sig) -> None:
+    if sig is not None:
+        lst.append(sig)
 
 
 def apply_multi_timeframe(signals: list[Signal], bonus: int = 15) -> None:
