@@ -3,6 +3,147 @@
   "timeframe": "daily",
   "pattern": "Triple Bottom",
   "status": "Confirmed",
+  "event_index": 2467,
+  "event_date": "2026-12-23",
+  "bottoms": [
+   {
+    "date": "2026-10-22",
+    "rsi": 30.56,
+    "low": 208.62
+   },
+   {
+    "date": "2026-11-23",
+    "rsi": 35.33,
+    "low": 204.67
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 35.86,
+    "low": 194.5
+   }
+  ],
+  "neckline": 55.9,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": true,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": NaN,
+  "score": 107,
+  "symbol": "JAGSNPHARM",
+  "name": "Jagsonpal Pharmaceuticals Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "JAGSNPHARM|daily|Triple Bottom|Confirmed|2026-12-18",
+  "chart": "charts/2026-12-29_JAGSNPHARM_daily_Confirmed.png",
+  "alert_date": "2026-12-29"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 2467,
+  "event_date": "2026-12-23",
+  "bottoms": [
+   {
+    "date": "2026-11-16",
+    "rsi": 32.39,
+    "low": 402.05
+   },
+   {
+    "date": "2026-12-15",
+    "rsi": 34.01,
+    "low": 379.0
+   }
+  ],
+  "neckline": 52.48,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": NaN,
+  "score": 86,
+  "symbol": "ASHAPURMIN",
+  "name": "Ashapura Minechem Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "ASHAPURMIN|daily|Double Bottom|Confirmed|2026-12-15",
+  "chart": "charts/2026-12-29_ASHAPURMIN_daily_Confirmed.png",
+  "alert_date": "2026-12-29"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 2468,
+  "event_date": "2026-12-24",
+  "bottoms": [
+   {
+    "date": "2026-10-23",
+    "rsi": 21.81,
+    "low": 38.95
+   },
+   {
+    "date": "2026-12-22",
+    "rsi": 21.4,
+    "low": 33.98
+   }
+  ],
+  "neckline": 44.8,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": false,
+  "rise_pct": NaN,
+  "score": 81,
+  "symbol": "IMAGICAA",
+  "name": "Imagicaaworld Entertainment Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "IMAGICAA|daily|Double Bottom|Confirmed|2026-12-22",
+  "chart": "charts/2026-12-29_IMAGICAA_daily_Confirmed.png",
+  "alert_date": "2026-12-29"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 1424,
+  "event_date": "2026-12-24",
+  "bottoms": [
+   {
+    "date": "2026-11-25",
+    "rsi": 34.39,
+    "low": 549.4
+   },
+   {
+    "date": "2026-12-16",
+    "rsi": 39.13,
+    "low": 561.15
+   }
+  ],
+  "neckline": 56.89,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": NaN,
+  "score": 80,
+  "symbol": "JUBLINGREA",
+  "name": "Jubilant Ingrevia Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "JUBLINGREA|daily|Double Bottom|Confirmed|2026-12-16",
+  "chart": "charts/2026-12-29_JUBLINGREA_daily_Confirmed.png",
+  "alert_date": "2026-12-29"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Confirmed",
   "event_index": 2470,
   "event_date": "2026-12-24",
   "bottoms": [
