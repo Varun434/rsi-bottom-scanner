@@ -3,6 +3,147 @@
   "timeframe": "daily",
   "pattern": "Triple Bottom",
   "status": "Confirmed",
+  "event_index": 381,
+  "event_date": "2026-12-28",
+  "bottoms": [
+   {
+    "date": "2026-10-26",
+    "rsi": 25.43,
+    "low": 64.87
+   },
+   {
+    "date": "2026-11-03",
+    "rsi": 24.16,
+    "low": 58.22
+   },
+   {
+    "date": "2026-12-18",
+    "rsi": 28.63,
+    "low": 53.0
+   }
+  ],
+  "neckline": 42.24,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": true,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": NaN,
+  "score": 110,
+  "symbol": "DIGITIDE",
+  "name": "Digitide Solutions Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "DIGITIDE|daily|Triple Bottom|Confirmed|2026-12-18",
+  "chart": "charts/2026-12-31_DIGITIDE_daily_Confirmed.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 2467,
+  "event_date": "2026-12-28",
+  "bottoms": [
+   {
+    "date": "2026-11-25",
+    "rsi": 29.0,
+    "low": 561.3
+   },
+   {
+    "date": "2026-12-16",
+    "rsi": 30.27,
+    "low": 519.0
+   }
+  ],
+  "neckline": 45.73,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": NaN,
+  "score": 88,
+  "symbol": "STLTECH",
+  "name": "Sterlite Technologies Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "STLTECH|daily|Double Bottom|Confirmed|2026-12-16",
+  "chart": "charts/2026-12-31_STLTECH_daily_Confirmed.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 2467,
+  "event_date": "2026-12-28",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 33.01,
+    "low": 205.1
+   },
+   {
+    "date": "2026-12-23",
+    "rsi": 39.78,
+    "low": 221.2
+   }
+  ],
+  "neckline": 62.11,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": NaN,
+  "score": 80,
+  "symbol": "INDOCO",
+  "name": "Indoco Remedies Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "INDOCO|daily|Double Bottom|Confirmed|2026-12-23",
+  "chart": "charts/2026-12-31_INDOCO_daily_Confirmed.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 40,
+  "event_date": "2026-12-29",
+  "bottoms": [
+   {
+    "date": "2026-11-25",
+    "rsi": 28.57,
+    "low": 228.05
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 35.42,
+    "low": 236.55
+   }
+  ],
+  "neckline": 53.91,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": NaN,
+  "score": 73,
+  "symbol": "BONDADA",
+  "name": "Bondada Engineering Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "BONDADA|daily|Double Bottom|Confirmed|2026-12-17",
+  "chart": "charts/2026-12-31_BONDADA_daily_Confirmed.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Confirmed",
   "event_index": 1195,
   "event_date": "2026-12-29",
   "bottoms": [
