@@ -40,6 +40,45 @@
  },
  {
   "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Confirmed",
+  "event_index": 2469,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 29.89,
+    "low": 1189.8
+   },
+   {
+    "date": "2026-11-06",
+    "rsi": 29.85,
+    "low": 1087.0
+   },
+   {
+    "date": "2026-12-16",
+    "rsi": 32.02,
+    "low": 986.1
+   }
+  ],
+  "neckline": 44.83,
+  "rsi_now": 45.89,
+  "close": 1033.4,
+  "divergence": true,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": 4.8,
+  "score": 107,
+  "symbol": "UNIVCABLES",
+  "name": "Universal Cables Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "UNIVCABLES|daily|Triple Bottom|Confirmed|2026-12-16",
+  "chart": "charts/2026-12-31_UNIVCABLES_daily_Confirmed.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
   "pattern": "Double Bottom",
   "status": "Confirmed",
   "event_index": 2467,
@@ -70,6 +109,74 @@
   "mtf": [],
   "key": "STLTECH|daily|Double Bottom|Confirmed|2026-12-16",
   "chart": "charts/2026-12-31_STLTECH_daily_Confirmed.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 1187,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-11-09",
+    "rsi": 20.75,
+    "low": 373.95
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 24.74,
+    "low": 335.5
+   }
+  ],
+  "neckline": 44.1,
+  "rsi_now": 26.22,
+  "close": 329.85,
+  "divergence": true,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": -1.7,
+  "score": 87,
+  "symbol": "KIRLFER",
+  "name": "Kirloskar Ferrous Industries Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "KIRLFER|daily|Double Bottom|Forming|2026-12-28",
+  "chart": "charts/2026-12-31_KIRLFER_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 521,
+  "event_date": "2027-01-01",
+  "bottoms": [
+   {
+    "date": "2026-10-09",
+    "rsi": 36.86,
+    "low": 1178.5
+   },
+   {
+    "date": "2026-11-27",
+    "rsi": 38.7,
+    "low": 1149.0
+   }
+  ],
+  "neckline": 46.85,
+  "rsi_now": 49.88,
+  "close": 1254.5,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 9.2,
+  "score": 85,
+  "symbol": "TORNTPOWER",
+  "name": "Torrent Power Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "TORNTPOWER|weekly|Double Bottom|Confirmed|2026-11-27",
+  "chart": "charts/2026-12-31_TORNTPOWER_weekly_Confirmed.png",
   "alert_date": "2026-12-31"
  },
  {
@@ -108,6 +215,281 @@
  },
  {
   "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 115,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 34.3,
+    "low": 526.0
+   },
+   {
+    "date": "2026-11-30",
+    "rsi": 39.86,
+    "low": 530.0
+   },
+   {
+    "date": "2026-12-29",
+    "rsi": 39.09,
+    "low": 518.25
+   }
+  ],
+  "neckline": 56.31,
+  "rsi_now": 40.16,
+  "close": 521.65,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.7,
+  "score": 80,
+  "symbol": "KUSUMGAR",
+  "name": "Kusumgar Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "KUSUMGAR|daily|Triple Bottom|Forming|2026-12-29",
+  "chart": "charts/2026-12-31_KUSUMGAR_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 2468,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-12-17",
+    "rsi": 33.72,
+    "low": 525.0
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 41.59,
+    "low": 532.6
+   }
+  ],
+  "neckline": 51.01,
+  "rsi_now": 48.55,
+  "close": 555.2,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": 4.2,
+  "score": 80,
+  "symbol": "PREMEXPLN",
+  "name": "Premier Explosives Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "PREMEXPLN|daily|Double Bottom|Confirmed|2026-12-28",
+  "chart": "charts/2026-12-31_PREMEXPLN_daily_Confirmed.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 1263,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-11-02",
+    "rsi": 34.17,
+    "low": 191.25
+   },
+   {
+    "date": "2026-11-23",
+    "rsi": 39.21,
+    "low": 192.5
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 38.55,
+    "low": 188.1
+   }
+  ],
+  "neckline": 64.05,
+  "rsi_now": 46.69,
+  "close": 197.34,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 4.9,
+  "score": 80,
+  "symbol": "SAPPHIRE",
+  "name": "Sapphire Foods India Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "SAPPHIRE|daily|Triple Bottom|Forming|2026-12-28",
+  "chart": "charts/2026-12-31_SAPPHIRE_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2468,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-10-08",
+    "rsi": 31.76,
+    "low": 540.2
+   },
+   {
+    "date": "2026-11-02",
+    "rsi": 30.56,
+    "low": 524.5
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 32.47,
+    "low": 531.35
+   }
+  ],
+  "neckline": 72.14,
+  "rsi_now": 41.32,
+  "close": 546.9,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 2.9,
+  "score": 77,
+  "symbol": "BRIGADE",
+  "name": "Brigade Enterprises Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "BRIGADE|daily|Triple Bottom|Forming|2026-12-28",
+  "chart": "charts/2026-12-31_BRIGADE_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 1553,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-10-26",
+    "rsi": 35.6,
+    "low": 292.26
+   },
+   {
+    "date": "2026-11-26",
+    "rsi": 30.34,
+    "low": 283.5
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 34.08,
+    "low": 276.1
+   }
+  ],
+  "neckline": 54.71,
+  "rsi_now": 41.5,
+  "close": 283.0,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 2.5,
+  "score": 77,
+  "symbol": "HAPPSTMNDS",
+  "name": "Happiest Minds Technologies Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "monthly",
+   "weekly"
+  ],
+  "key": "HAPPSTMNDS|daily|Triple Bottom|Forming|2026-12-28",
+  "chart": "charts/2026-12-31_HAPPSTMNDS_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2469,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-10-28",
+    "rsi": 33.68,
+    "low": 334.3
+   },
+   {
+    "date": "2026-11-27",
+    "rsi": 29.33,
+    "low": 319.3
+   },
+   {
+    "date": "2026-12-29",
+    "rsi": 34.24,
+    "low": 313.75
+   }
+  ],
+  "neckline": 60.87,
+  "rsi_now": 43.49,
+  "close": 321.0,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 2.3,
+  "score": 77,
+  "symbol": "TATAPOWER",
+  "name": "Tata Power Company Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "TATAPOWER|daily|Triple Bottom|Forming|2026-12-29",
+  "chart": "charts/2026-12-31_TATAPOWER_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 1785,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-10-08",
+    "rsi": 33.91,
+    "low": 448.0
+   },
+   {
+    "date": "2026-10-30",
+    "rsi": 35.92,
+    "low": 435.0
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 31.11,
+    "low": 420.0
+   }
+  ],
+  "neckline": 61.55,
+  "rsi_now": 42.5,
+  "close": 431.8,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 2.8,
+  "score": 76,
+  "symbol": "IRCTC",
+  "name": "Indian Railway Catering And Tourism Corporation Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "IRCTC|daily|Triple Bottom|Forming|2026-12-28",
+  "chart": "charts/2026-12-31_IRCTC_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
   "pattern": "Double Bottom",
   "status": "Confirmed",
   "event_index": 40,
@@ -138,6 +520,532 @@
   "mtf": [],
   "key": "BONDADA|daily|Double Bottom|Confirmed|2026-12-17",
   "chart": "charts/2026-12-31_BONDADA_daily_Confirmed.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 477,
+  "event_date": "2027-01-01",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 35.96,
+    "low": 892.9
+   },
+   {
+    "date": "2026-12-25",
+    "rsi": 43.86,
+    "low": 966.8
+   }
+  ],
+  "neckline": 52.59,
+  "rsi_now": 44.76,
+  "close": 981.2,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 1.5,
+  "score": 71,
+  "symbol": "NAM-INDIA",
+  "name": "Nippon Life India Asset Management Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "NAM-INDIA|weekly|Double Bottom|Forming|2026-12-25",
+  "chart": "charts/2026-12-31_NAM-INDIA_weekly_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2469,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-11-18",
+    "rsi": 32.28,
+    "low": 252.2
+   },
+   {
+    "date": "2026-12-29",
+    "rsi": 36.68,
+    "low": 244.45
+   }
+  ],
+  "neckline": 49.54,
+  "rsi_now": 36.99,
+  "close": 246.4,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.8,
+  "score": 71,
+  "symbol": "TMPV",
+  "name": "Tata Motors Passenger Vehicles Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "TMPV|daily|Double Bottom|Forming|2026-12-29",
+  "chart": "charts/2026-12-31_TMPV_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 1038,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-12-15",
+    "rsi": 34.96,
+    "low": 126.78
+   },
+   {
+    "date": "2026-12-29",
+    "rsi": 36.73,
+    "low": 126.15
+   }
+  ],
+  "neckline": 53.23,
+  "rsi_now": 41.51,
+  "close": 129.52,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 2.7,
+  "score": 70,
+  "symbol": "EMIL",
+  "name": "Electronics Mart India Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "EMIL|daily|Double Bottom|Forming|2026-12-29",
+  "chart": "charts/2026-12-31_EMIL_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2260,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-12-02",
+    "rsi": 34.73,
+    "low": 950.1
+   },
+   {
+    "date": "2026-12-29",
+    "rsi": 41.03,
+    "low": 963.0
+   }
+  ],
+  "neckline": 59.27,
+  "rsi_now": 44.97,
+  "close": 981.2,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 1.9,
+  "score": 70,
+  "symbol": "NAM-INDIA",
+  "name": "Nippon Life India Asset Management Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "NAM-INDIA|daily|Double Bottom|Forming|2026-12-29",
+  "chart": "charts/2026-12-31_NAM-INDIA_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 1714,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-11-18",
+    "rsi": 34.9,
+    "low": 330.5
+   },
+   {
+    "date": "2026-12-29",
+    "rsi": 39.58,
+    "low": 332.8
+   }
+  ],
+  "neckline": 61.17,
+  "rsi_now": 44.51,
+  "close": 338.9,
+  "divergence": false,
+  "volume_ok": true,
+  "higher_low": true,
+  "rise_pct": 1.8,
+  "score": 65,
+  "symbol": "SUMICHEM",
+  "name": "Sumitomo Chemical India Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "SUMICHEM|daily|Double Bottom|Forming|2026-12-29",
+  "chart": "charts/2026-12-31_SUMICHEM_daily_Forming.png",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2468,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-11-18",
+    "rsi": 28.77,
+    "low": 36.5
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 26.65,
+    "low": 33.35
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 27.11,
+    "low": 32.26
+   }
+  ],
+  "neckline": 49.55,
+  "rsi_now": 34.53,
+  "close": 32.92,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 2.0,
+  "score": 64,
+  "symbol": "ABFRL",
+  "name": "Aditya Birla Fashion and Retail Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "ABFRL|daily|Triple Bottom|Forming|2026-12-28",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2468,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 31.76,
+    "low": 813.95
+   },
+   {
+    "date": "2026-11-30",
+    "rsi": 30.39,
+    "low": 768.15
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 28.87,
+    "low": 669.25
+   }
+  ],
+  "neckline": 51.47,
+  "rsi_now": 30.96,
+  "close": 684.6,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 2.3,
+  "score": 63,
+  "symbol": "DREDGECORP",
+  "name": "Dredging Corporation of India Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "DREDGECORP|daily|Triple Bottom|Forming|2026-12-28",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 2469,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-11-23",
+    "rsi": 33.25,
+    "low": 133.4
+   },
+   {
+    "date": "2026-12-17",
+    "rsi": 32.13,
+    "low": 125.7
+   },
+   {
+    "date": "2026-12-29",
+    "rsi": 32.13,
+    "low": 121.92
+   }
+  ],
+  "neckline": 45.17,
+  "rsi_now": 34.04,
+  "close": 123.2,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 1.0,
+  "score": 61,
+  "symbol": "NOCIL",
+  "name": "NOCIL Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "NOCIL|daily|Triple Bottom|Forming|2026-12-29",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Forming",
+  "event_index": 456,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-11-23",
+    "rsi": 36.24,
+    "low": 482.0
+   },
+   {
+    "date": "2026-12-03",
+    "rsi": 37.61,
+    "low": 475.0
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 34.19,
+    "low": 451.0
+   }
+  ],
+  "neckline": 56.86,
+  "rsi_now": 34.85,
+  "close": 453.55,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 0.6,
+  "score": 60,
+  "symbol": "HEXT",
+  "name": "Hexaware Technologies Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "HEXT|daily|Triple Bottom|Forming|2026-12-28",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2469,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-11-20",
+    "rsi": 34.93,
+    "low": 75.25
+   },
+   {
+    "date": "2026-12-29",
+    "rsi": 41.01,
+    "low": 76.49
+   }
+  ],
+  "neckline": 61.35,
+  "rsi_now": 41.56,
+  "close": 76.78,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 0.4,
+  "score": 55,
+  "symbol": "ANDHRSUGAR",
+  "name": "The Andhra Sugars Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "ANDHRSUGAR|daily|Double Bottom|Forming|2026-12-29",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 1327,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-11-02",
+    "rsi": 33.69,
+    "low": 115.2
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 38.13,
+    "low": 116.7
+   }
+  ],
+  "neckline": 61.39,
+  "rsi_now": 45.75,
+  "close": 121.01,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 3.7,
+  "score": 55,
+  "symbol": "DEVYANI",
+  "name": "Devyani International Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "DEVYANI|daily|Double Bottom|Forming|2026-12-28",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2468,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-12-02",
+    "rsi": 33.23,
+    "low": 115.78
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 36.84,
+    "low": 116.5
+   }
+  ],
+  "neckline": 56.94,
+  "rsi_now": 40.58,
+  "close": 117.8,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": 1.1,
+  "score": 55,
+  "symbol": "SAMMAANCAP",
+  "name": "Sammaan Capital Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "SAMMAANCAP|daily|Double Bottom|Forming|2026-12-28",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 521,
+  "event_date": "2027-01-01",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 36.47,
+    "low": 2053.0
+   },
+   {
+    "date": "2026-12-25",
+    "rsi": 33.97,
+    "low": 1913.1
+   }
+  ],
+  "neckline": 48.9,
+  "rsi_now": 34.7,
+  "close": 1961.6,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 2.5,
+  "score": 52,
+  "symbol": "ZFCVINDIA",
+  "name": "ZF Commercial Vehicle Control Systems India Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "ZFCVINDIA|weekly|Double Bottom|Forming|2026-12-25",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 2469,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-11-09",
+    "rsi": 33.31,
+    "low": 508.55
+   },
+   {
+    "date": "2026-12-29",
+    "rsi": 32.0,
+    "low": 463.5
+   }
+  ],
+  "neckline": 59.89,
+  "rsi_now": 37.1,
+  "close": 477.8,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 3.1,
+  "score": 51,
+  "symbol": "INTELLECT",
+  "name": "Intellect Design Arena Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "INTELLECT|daily|Double Bottom|Forming|2026-12-29",
+  "alert_date": "2026-12-31"
+ },
+ {
+  "timeframe": "weekly",
+  "pattern": "Double Bottom",
+  "status": "Forming",
+  "event_index": 65,
+  "event_date": "2027-01-01",
+  "bottoms": [
+   {
+    "date": "2026-10-23",
+    "rsi": 37.6,
+    "low": 440.0
+   },
+   {
+    "date": "2026-12-25",
+    "rsi": 37.44,
+    "low": 423.45
+   }
+  ],
+  "neckline": 50.53,
+  "rsi_now": 38.84,
+  "close": 436.25,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": 3.0,
+  "score": 50,
+  "symbol": "ARSSBL",
+  "name": "Anand Rathi Share and Stock Brokers Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "ARSSBL|weekly|Double Bottom|Forming|2026-12-25",
   "alert_date": "2026-12-31"
  },
  {
