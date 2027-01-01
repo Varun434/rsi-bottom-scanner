@@ -3,6 +3,116 @@
   "timeframe": "daily",
   "pattern": "Triple Bottom",
   "status": "Confirmed",
+  "event_index": 2468,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-10-30",
+    "rsi": 22.85,
+    "low": 168.1
+   },
+   {
+    "date": "2026-11-26",
+    "rsi": 26.68,
+    "low": 160.05
+   },
+   {
+    "date": "2026-12-22",
+    "rsi": 26.53,
+    "low": 143.15
+   }
+  ],
+  "neckline": 40.56,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": true,
+  "volume_ok": false,
+  "higher_low": true,
+  "rise_pct": NaN,
+  "score": 116,
+  "symbol": "GENESYS",
+  "name": "Genesys International Corporation Limited",
+  "industry": "",
+  "mtf": [
+   "daily",
+   "weekly"
+  ],
+  "key": "GENESYS|daily|Triple Bottom|Confirmed|2026-12-22",
+  "chart": "charts/2027-01-02_GENESYS_daily_Confirmed.png",
+  "alert_date": "2027-01-02"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 2468,
+  "event_date": "2026-12-31",
+  "bottoms": [
+   {
+    "date": "2026-12-15",
+    "rsi": 27.93,
+    "low": 525.5
+   },
+   {
+    "date": "2026-12-28",
+    "rsi": 26.39,
+    "low": 495.9
+   }
+  ],
+  "neckline": 37.7,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": NaN,
+  "score": 69,
+  "symbol": "DOLPHIN",
+  "name": "Dolphin Offshore Enterprises (India) Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "DOLPHIN|daily|Double Bottom|Confirmed|2026-12-28",
+  "chart": "charts/2027-01-02_DOLPHIN_daily_Confirmed.png",
+  "alert_date": "2027-01-02"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Double Bottom",
+  "status": "Confirmed",
+  "event_index": 741,
+  "event_date": "2026-12-30",
+  "bottoms": [
+   {
+    "date": "2026-11-25",
+    "rsi": 33.05,
+    "low": 146.7
+   },
+   {
+    "date": "2026-12-22",
+    "rsi": 31.55,
+    "low": 140.0
+   }
+  ],
+  "neckline": 52.54,
+  "rsi_now": NaN,
+  "close": NaN,
+  "divergence": false,
+  "volume_ok": false,
+  "higher_low": false,
+  "rise_pct": NaN,
+  "score": 66,
+  "symbol": "RBZJEWEL",
+  "name": "RBZ Jewellers Limited",
+  "industry": "",
+  "mtf": [],
+  "key": "RBZJEWEL|daily|Double Bottom|Confirmed|2026-12-22",
+  "chart": "charts/2027-01-02_RBZJEWEL_daily_Confirmed.png",
+  "alert_date": "2027-01-02"
+ },
+ {
+  "timeframe": "daily",
+  "pattern": "Triple Bottom",
+  "status": "Confirmed",
   "event_index": 381,
   "event_date": "2026-12-28",
   "bottoms": [
